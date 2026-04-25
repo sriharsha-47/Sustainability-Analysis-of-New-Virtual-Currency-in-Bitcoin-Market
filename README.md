@@ -1,0 +1,2 @@
+# Sustainability-Analysis-of-New-Virtual-Currency-in-Bitcoin-Market
+In this Modernized and Rapidly Developing AI Technology, Quantum attacks combined with AI assistance makes easier to decode the most stabilized virtual currency-Bitcoin. It's SHA-256 algorithm is vulnerable to quantum attacks. So here is the analysis of new Quantum safe  and Eco-Sustainable virtual currency startup- QRL (Quantum  Resistant Ledger).
