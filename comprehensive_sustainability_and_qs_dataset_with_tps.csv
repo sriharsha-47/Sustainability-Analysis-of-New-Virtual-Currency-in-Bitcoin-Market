@@ -1,0 +1,6 @@
+Coin,Consensus_Mechanism,Encryption_Algorithm,Quantum_Resistant,Est_Energy_Usage_TWh_yr,Carbon_Footprint_Category,Sustainability_Rating,Source_Evidence,PQC_Readiness,Upgrade_Agility,Key_Safety_Score,Ecosystem_Maturity,QS_Index,QS_Score_100,Theoretical_Max_TPS
+bitcoin,Proof of Work (PoW),SHA-256,No,130.0,Very High,Poor,Cambridge Centre for Alternative Finance (CBECI),0.0,0.2,0.5,1.0,0.26,26.0,7
+ethereum,Proof of Stake (PoS),Keccak-256,No,0.0026,Very Low,Excellent,CCRI (Crypto Carbon Ratings Institute) Post-Merge Report,0.5,0.8,0.2,1.0,0.58,57.99999999999999,30
+solana,Proof of History/Stake (PoH/PoS),Ed25519,No,0.0001,Extremely Low,Excellent,Solana Foundation Official Energy Report,0.0,0.9,0.2,0.8,0.39,39.00000000000001,65000
+cardano,Proof of Stake (PoS),Ed25519 / Blake2b,No,0.0002,Extremely Low,Excellent,Cardano Foundation & IOHK Research,0.5,0.8,0.5,0.8,0.6200000000000001,62.000000000000014,250
+qrl,Proof of Stake (PoS),XMSS (eXtended Merkle Signature Scheme),Yes,5e-05,Extremely Low,Excellent,QRL Foundation Whitepaper (XMSS NIST specification),1.0,0.9,1.0,0.3,0.9000000000000001,90.00000000000001,50
